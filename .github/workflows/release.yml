@@ -1,0 +1,32 @@
+name: Release files
+
+# Adds the theme to a release, so that GitHub can count its downloads.
+on:
+  release:
+    types: [published]
+  # For a release that has no file yet.
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag of the release, such as v1.0.0
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ inputs.tag || github.event.release.tag_name }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: refs/tags/${{ inputs.tag || github.event.release.tag_name }}
+
+      # HACS installs every file of a release, so add nothing else here.
+      # Not with --clobber: replacing a file sets its download count back to 0.
+      - name: Upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$TAG" themes/biscayne.yaml
