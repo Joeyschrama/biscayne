@@ -5,9 +5,10 @@
 <!-- ha-marketplace:exclude-start -->
 
 <p align="center">
-  <a href="https://github.com/Joeyschrama/biscayne/releases/latest"><img src="https://img.shields.io/github/v/release/Joeyschrama/biscayne?style=for-the-badge&label=release&labelColor=21154f&color=c82e7c" alt="Latest release"></a>
-  <a href="https://www.home-assistant.io"><img src="https://img.shields.io/badge/Home_Assistant-2026.12+-0a7e8b?style=for-the-badge&labelColor=21154f" alt="Home Assistant 2026.12 or newer"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-ff8a5c?style=for-the-badge&labelColor=21154f" alt="MIT license"></a>
+  <a href="https://github.com/Joeyschrama/biscayne/releases/latest"><img src="https://raw.githubusercontent.com/Joeyschrama/biscayne/badges/release.svg" alt="Latest release"></a>
+  <a href="https://github.com/Joeyschrama/biscayne/stargazers"><img src="https://raw.githubusercontent.com/Joeyschrama/biscayne/badges/stars.svg" alt="Number of stars"></a>
+  <a href="https://www.home-assistant.io"><img src="https://raw.githubusercontent.com/Joeyschrama/biscayne/badges/home-assistant.svg" alt="Home Assistant 2026.12 or newer"></a>
+  <a href="LICENSE"><img src="https://raw.githubusercontent.com/Joeyschrama/biscayne/badges/license.svg" alt="MIT license"></a>
 </p>
 
 <p align="center">
