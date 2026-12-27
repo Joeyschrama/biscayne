@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/Joeyschrama/biscayne/releases/latest"><img src="https://raw.githubusercontent.com/Joeyschrama/biscayne/badges/release.svg" alt="Latest release"></a>
+  <a href="https://github.com/Joeyschrama/biscayne/releases"><img src="https://raw.githubusercontent.com/Joeyschrama/biscayne/badges/downloads.svg" alt="Number of downloads"></a>
   <a href="https://github.com/Joeyschrama/biscayne/stargazers"><img src="https://raw.githubusercontent.com/Joeyschrama/biscayne/badges/stars.svg" alt="Number of stars"></a>
   <a href="https://www.home-assistant.io"><img src="https://raw.githubusercontent.com/Joeyschrama/biscayne/badges/home-assistant.svg" alt="Home Assistant 2026.12 or newer"></a>
   <a href="LICENSE"><img src="https://raw.githubusercontent.com/Joeyschrama/biscayne/badges/license.svg" alt="MIT license"></a>
