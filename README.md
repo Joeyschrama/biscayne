@@ -26,6 +26,25 @@ that follows your device.
   <img src="images/styles.webp" alt="The same dashboard changing through all twelve Biscayne styles" width="100%">
 </p>
 
+## Do much more with Biscayne Studio
+
+<p align="center">
+  <a href="https://github.com/Joeyschrama/biscayne-studio"><img src="images/studio.webp" alt="Biscayne Studio, a settings page with a live preview and all twelve styles" width="100%"></a>
+</p>
+
+The theme works on its own. Add the free [**Biscayne Studio**](https://github.com/Joeyschrama/biscayne-studio) and you
+get a settings page in your sidebar, with a live preview:
+
+- **Make it yours without YAML.** Corners, glass, blur, glow and your own accent colour, kept when the theme updates.
+- **Switch styles by itself.** One by day, another in the evening.
+- **Weather and movement** over the scenes, or your own photo behind the glass.
+- **Presets** you can share with a short code.
+- **Tablet mode** for slow wall tablets, and separate settings for every user.
+
+<p align="center">
+  <a href="https://my.home-assistant.io/redirect/marketplace_repository/?owner=Joeyschrama&repository=biscayne-studio&category=integration"><img src="https://my.home-assistant.io/badges/marketplace_repository.svg" alt="Open Biscayne Studio in the Marketplace of your Home Assistant"></a>
+</p>
+
 ## Pick your style
 
 Each picture shows the dark version on the left and the light version on the right.
@@ -68,7 +87,7 @@ Each picture shows the dark version on the left and the light version on the rig
 - **All of Home Assistant.** Dashboards, the sidebar, settings, the calendar, switches, sliders and graphs match.
 - **Made to be read.** Calm contrast and quiet gradients, so the scene stays in the background.
 - **Nothing to load.** The scenes are drawn inside the theme. No picture downloads, no fonts, no extra cards needed.
-- **Yours to tune.** Change the corners, the glass and the blur with [three settings](#make-it-yours).
+- **Yours to tune.** Change everything on a settings page with [Biscayne Studio](#do-much-more-with-biscayne-studio), or [by hand](#make-it-yours).
 
 <p align="center">
   <img src="images/phones.webp" alt="Six Biscayne styles on a phone" width="100%">
@@ -116,7 +135,7 @@ frontend:
 
 ## Make it yours
 
-These settings are at the start of each style in `themes/biscayne.yaml`. Run the action `frontend.reload_themes` after a
+The easy way is [Biscayne Studio](#do-much-more-with-biscayne-studio). Without it, these settings are at the start of each style in `themes/biscayne.yaml`. Run the action `frontend.reload_themes` after a
 change. An update replaces the file, so write down what you changed.
 
 | Setting | What it does |
